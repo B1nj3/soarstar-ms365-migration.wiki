@@ -1,1 +1,6 @@
-Welcome to the soarstar-ms365-migration wiki!# risk assessment #  GDPR compliance, 
+Welcome to the star star-ms365-migration wiki!
+# risk assessment 
+#  GDPR compliance
+# Training sessions
+
+
